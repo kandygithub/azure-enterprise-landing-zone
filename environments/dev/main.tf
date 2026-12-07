@@ -67,3 +67,18 @@ module "storage_account" {
   resource_group_name  = module.resource_group.resource_group_name
   location             = var.location
 }
+data "azurerm_client_config" "current" {}
+
+module "key_vault" {
+  source = "../../modules/key-vault"
+
+  key_vault_name      = var.key_vault_name
+  resource_group_name = module.resource_group.resource_group_name
+  location            = var.location
+  tenant_id           = data.azurerm_client_config.current.tenant_id
+}
+resource "azurerm_role_assignment" "key_vault_secrets_officer" {
+  scope                = module.key_vault.key_vault_id
+  role_definition_name = "Key Vault Secrets Officer"
+  principal_id         = data.azurerm_client_config.current.object_id
+}

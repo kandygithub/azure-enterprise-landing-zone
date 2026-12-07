@@ -60,3 +60,7 @@ variable "enable_vm" {
   type        = bool
   default     = false
 }
+variable "key_vault_name" {
+  description = "Name of the Azure Key Vault"
+  type        = string
+}

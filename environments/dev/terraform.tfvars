@@ -15,3 +15,4 @@ admin_username       = "azureuser"
 public_ip_name       = "pip-dev-app"
 storage_account_name = "stkandydev001"
 enable_vm            = false
+key_vault_name       = "kv-kandy-dev-001"
