@@ -24,3 +24,39 @@ variable "account_replication_type" {
   type        = string
   default     = "LRS"
 }
+
+variable "allow_nested_items_to_be_public" {
+  description = "Allow containers and blobs to be configured for public access"
+  type        = bool
+  default     = true
+}
+
+variable "versioning_enabled" {
+  description = "Enable blob versioning"
+  type        = bool
+  default     = false
+}
+
+variable "blob_soft_delete_retention_days" {
+  description = "Number of days to retain deleted blobs"
+  type        = number
+  default     = 0
+}
+
+variable "container_soft_delete_retention_days" {
+  description = "Number of days to retain deleted containers"
+  type        = number
+  default     = 0
+}
+
+variable "shared_access_key_enabled" {
+  description = "Allow authentication using Storage Account access keys"
+  type        = bool
+  default     = true
+}
+
+variable "default_to_oauth_authentication" {
+  description = "Default to Microsoft Entra ID authentication in Azure portal"
+  type        = bool
+  default     = false
+}

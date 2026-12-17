@@ -5,8 +5,13 @@
 *.tfstate
 *.tfstate.*
 
+# Terraform saved plan files
+tfplan
+*.tfplan
+
 # Terraform crash logs
 crash.log
+crash.*.log
 
 # Terraform override files
 override.tf
