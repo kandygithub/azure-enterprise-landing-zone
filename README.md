@@ -155,8 +155,19 @@ Current limitations include:
 - Centralized governance, monitoring and multi-environment architecture are planned.
 - Terraform-managed deletion locks can be removed by authorized operations.
 
-## Author
+## Technical Documentation
 
+Detailed technical documentation is available in the following guides:
+
+| Document | Description |
+|---|---|
+| [Architecture](docs/architecture.md) | Infrastructure design, network topology and architectural decisions |
+| [Remote State](docs/remote-state.md) | Terraform backend, authentication, state locking and recovery |
+| [Deployment Guide](docs/deployment-guide.md) | Prerequisites, deployment procedures and operational verification |
+| [Security](docs/security.md) | Identity management, network security, data protection and security roadmap |
+| [Cost Optimization](docs/cost-optimization.md) | Resource cost management, optional compute and operational guidelines |
+
+## Author
 Kandeepan Bharathidasan
 
 Cloud and DevOps | Azure Platform Engineering | Infrastructure as Code
